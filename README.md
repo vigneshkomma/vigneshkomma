@@ -1,7 +1,5 @@
 ## 👋 Hi there, I'm Vignesh Komma
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnR4ajVoOGx0ajRkYjdvNmtlcHNtazh3YzM1bmR6MnRlcHk0OHZzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
-
 🏠 **Hyderabad, India**  
 💻 **30 public repositories**  
 👥 **2 followers · 4 following**  
@@ -14,22 +12,15 @@
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**aws-secretsmanager-caching-python-async**](https://github.com/vigneshkomma/aws-secretsmanager-caching-python-async) | Async Python caching client for AWS Secrets Manager, backed by aiobotocore | 🐍 Python |
-| [**ping3-rs**](https://github.com/vigneshkomma/ping3-rs) | A Rust port of the ping3 Python library | 🦀 Rust |
-| [**codesource**](https://github.com/vigneshkomma/codesource) | A LangGraph AI agent with a frontend UI | ⚛️ TypeScript |
-| [**Autonomous-DevOps-AI-Agent**](https://github.com/vigneshkomma/Autonomous-DevOps-AI-Agent) | AI agent that monitors K8s pods, detects issues with an LLM, and auto-applies fixes | 🤖 Python |
-| [**forum**](https://github.com/vigneshkomma/forum) | Standard forum website built with Java and Spring Boot | ☕ Java |
-| [**amazon-ml-challenge**](https://github.com/vigneshkomma/amazon-ml-challenge) | Data pipeline for Business Entity Resolution Challenge 2026 | 📊 Python |
+| [**wagtail**](https://github.com/vigneshkomma/wagtail) | A Django CMS focused on flexibility and user experience (fork) | 🐍 Python |
+| [**pool**](https://github.com/vigneshkomma/pool) | A Django-based project management system | 🐍 Python |
+| [**game_gear**](https://github.com/vigneshkomma/game_gear) | A marketplace for games and PC components | 🐍 Python |
 
 ### 🎯 Open Source Contributions
 
-I actively fork and contribute to major open-source projects:
-
 - 🔄 **Google ADK-Python** — Contributed to the official Google Agent Development Kit
-- 🐍 **Django** — The web framework for perfectionists
-- ☁️ **Google Cloud Java** — Google Cloud Client Library for Java
+- 🐍 **Wagtail** — A Django CMS focused on flexibility and user experience
 - 📡 **Astropy** — Astronomy & astrophysics core library
-- 🔍 **SearXNG** — Free internet metasearch engine
-- 🐘 **Apache Hadoop** — Distributed computing framework
 
 ---
 
@@ -63,8 +54,6 @@ I actively fork and contribute to major open-source projects:
 
 <!--RECENT_ACTIVITY:start-->
 - ⭐ Pushed to [`aws-secretsmanager-caching-python-async`](https://github.com/vigneshkomma/aws-secretsmanager-caching-python-async)
-- 🔀 Forked [`apache/hadoop`](https://github.com/apache/hadoop)
-- 🔀 Forked [`django/django`](https://github.com/django/django)
 - 🚀 Contributed to [`google/adk-python`](https://github.com/google/adk-python) — opened PR #7961
 - 📦 Pushed updates to [`wagtail`](https://github.com/vigneshkomma/wagtail)
 <!--RECENT_ACTIVITY:end-->
